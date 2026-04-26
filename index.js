@@ -6,10 +6,12 @@
 //si esta activo y e apaga y si esta apagado se prende)
 //    e.classList.remove() *eliminia
 //    e.classList.add() *añade
+//    e.classList.contains() * comprueba si una classList esta activa
 const list = document.getElementById("list")
 const container = document.querySelector(".container");
 const button = document.getElementById("button");
 const input = document.getElementById("input")
+const counter = document.getElementById("counter");
 button.addEventListener("click", function () {
   if(input.value.trim() != ""){
     const li = document.createElement("li");
@@ -21,5 +23,4 @@ button.addEventListener("click", function () {
     input.value = "";
   }
 });
-
 console.log("Works Fine!!");

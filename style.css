@@ -1,33 +1,57 @@
 body {
     display:flex;
     align-items: center;
-    justify-items: center;
+    justify-content: center;
     flex-direction: column;
-    background-color: #000;
+    height: 100vh;
+    background: linear-gradient(to right, red, blue);
 }
 .things{
   text-decoration: line-through;
   color: #0f0;
 }
 
-/*#button:hover{
-    background-color: #fff;*/
+#button:hover{
+    background-color: #fff;
+    color: #000;
+    border-color: #000;
+    border: 1px solid #000;
 }
 #button{
+  border: 0;
+  border-radius: 10px;
   margin: 10px;
-  padding: 5px;
+  color: #fff;
+  padding: 10px;
+  font-family: 'Roboto Mono';
+  background-color: #000;
+}
+#button:active{
+  transform: scale(0.9);
 }
 #input {
-    margin: 10px;
+  font-family: 'Roboto Mono';
+  padding: 7px;
+  border-radius: 10px;
+  border: 1px solid black;
+  margin: 10px;
 
 }
+h1{
+  font-family: 'oi';
+}
 .container {
+  font-family: 'Roboto Mono';
+  display:flex;
   background-color: #fff;
   border-radius: 8px;
-  display:flex;
-  padding: 40px;
-  justify-content: center;
   align-items: center;
+  justify-content: center;
   flex-direction: column;
+  margin: auto;
+  inset: 0;
+  width: 400px;
+  min-height: 400px;
+  box-shadow: 5px 10px 10px rgba(0,0,0,0.5);
 
 }
