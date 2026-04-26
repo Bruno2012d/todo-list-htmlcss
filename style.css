@@ -6,7 +6,7 @@ body {
     height: 100vh;
     background: linear-gradient(to right, red, blue);
 }
-.things{
+.active{
   text-decoration: line-through;
   color: #0f0;
 }

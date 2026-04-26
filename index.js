@@ -12,15 +12,24 @@ const container = document.querySelector(".container");
 const button = document.getElementById("button");
 const input = document.getElementById("input")
 const counter = document.getElementById("counter");
+const toggle = document.querySelectorAll("#list li.active");
+function updateCounter(){
+  const total = document.querySelectorAll("#list li").length;
+  const done = document.querySelectorAll("#list li.active").length;
+  setTimeout(updateCounter, 0);
+  counter.textContent = `Already Done ${done}/${total}`;
+}
 button.addEventListener("click", function () {
   if(input.value.trim() != ""){
     const li = document.createElement("li");
     li.textContent = input.value;
     li.addEventListener("click", function() {
-      li.classList.toggle("things");
+      li.classList.toggle("active");
     })
     list.appendChild(li);
     input.value = "";
+    updateCounter();
   }
 });
+counter.textContent = `Already Done ${li.classList.contains("active")}/${list.lenght}`;
 console.log("Works Fine!!");
